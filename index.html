@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aide à la décision — Bourse</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --green: #1e8e3e;
+      --orange: #d97706;
+      --red: #d93025;
+      --accent: #0071e3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 32px 20px;
+      line-height: 1.5;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: flex-end; gap: 16px; margin-bottom: 24px;
+    }
+    h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+    .meta { font-size: 13px; color: var(--muted); }
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;
+    }
+    input, select {
+      padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--card); font-size: 14px; outline: none;
+    }
+    input { flex: 1; min-width: 220px; }
+    input:focus, select:focus { border-color: var(--accent); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card); border-radius: 16px; padding: 20px;
+      border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .symbol { font-size: 13px; font-weight: 600; color: var(--accent); }
+    .name { font-size: 17px; font-weight: 600; }
+    .sector { font-size: 12px; color: var(--muted); }
+    .score-badge {
+      font-size: 18px; font-weight: 700; padding: 6px 12px; border-radius: 12px;
+      color: #fff; min-width: 64px; text-align: center;
+    }
+    .score-high { background: var(--green); }
+    .score-mid { background: var(--orange); }
+    .score-low { background: var(--red); }
+    .price-row { display: flex; align-items: baseline; gap: 10px; }
+    .price { font-size: 22px; font-weight: 700; }
+    .pos { color: var(--green); font-weight: 600; font-size: 14px; }
+    .neg { color: var(--red); font-weight: 600; font-size: 14px; }
+    .metrics {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      background: var(--bg); padding: 12px; border-radius: 12px;
+    }
+    .metric-label { font-size: 11px; color: var(--muted); text-transform: uppercase; }
+    .metric-val { font-size: 14px; font-weight: 600; }
+    .signals { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 12px; background: #eef5ff; color: #005bb5;
+      padding: 4px 10px; border-radius: 999px;
+    }
+    .empty { text-align: center; color: var(--muted); padding: 40px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Tableau de bord Bourse</h1>
+        <p class="meta" id="updatedAt">Chargement des données...</p>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input type="search" id="search" placeholder="Rechercher une action, un symbole ou un secteur..." />
+      <select id="sort">
+        <option value="score">Trier par : Score décroissant</option>
+        <option value="rsi">Trier par : RSI croissant (survente)</option>
+        <option value="pe">Trier par : PER croissant (Value)</option>
+        <option value="dividend_pct">Trier par : Dividende décroissant</option>
+      </select>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <script>
+    let allStocks = [];
+
+    function fmt(val, suffix = "") {
+      return val === null || val === undefined ? "—" : `${val}${suffix}`;
+    }
+
+    function scoreClass(score) {
+      if (score >= 65) return "score-high";
+      if (score >= 40) return "score-mid";
+      return "score-low";
+    }
+
+    function render() {
+      const q = document.getElementById("search").value.toLowerCase();
+      const sortBy = document.getElementById("sort").value;
+
+      let list = allStocks.filter(s =>
+        s.name.toLowerCase().includes(q) ||
+        s.symbol.toLowerCase().includes(q) ||
+        s.sector.toLowerCase().includes(q)
+      );
+
+      list.sort((a, b) => {
+        if (sortBy === "score") return b.score - a.score;
+        if (sortBy === "rsi") return (a.rsi ?? 999) - (b.rsi ?? 999);
+        if (sortBy === "pe") return (a.pe ?? 999) - (b.pe ?? 999);
+        if (sortBy === "dividend_pct") return (b.dividend_pct ?? -1) - (a.dividend_pct ?? -1);
+        return 0;
+      });
+
+      const grid = document.getElementById("grid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty">Aucune action correspondante.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(s => {
+        const chgClass = (s.change_pct ?? 0) >= 0 ? "pos" : "neg";
+        const chgSign = (s.change_pct ?? 0) >= 0 ? "+" : "";
+        return `
+          <div class="card">
+            <div class="card-top">
+              <div>
+                <div class="symbol">${s.symbol}</div>
+                <div class="name">${s.name}</div>
+                <div class="sector">${s.sector}</div>
+              </div>
+              <div class="score-badge ${scoreClass(s.score)}">${s.score}</div>
+            </div>
+            <div class="price-row">
+              <span class="price">${fmt(s.price)} ${s.currency}</span>
+              <span class="${chgClass}">${chgSign}${fmt(s.change_pct, "%")}</span>
+            </div>
+            <div class="metrics">
+              <div><div class="metric-label">RSI (14j)</div><div class="metric-val">${fmt(s.rsi)}</div></div>
+              <div><div class="metric-label">PER</div><div class="metric-val">${fmt(s.pe)}</div></div>
+              <div><div class="metric-label">Dividende</div><div class="metric-val">${fmt(s.dividend_pct, "%")}</div></div>
+              <div><div class="metric-label">MM 50j</div><div class="metric-val">${fmt(s.ma50)}</div></div>
+              <div><div class="metric-label">MM 200j</div><div class="metric-val">${fmt(s.ma200)}</div></div>
+              <div><div class="metric-label">vs Haut 52s</div><div class="metric-val">${fmt(s.dist_high_52w, "%")}</div></div>
+            </div>
+            <div class="signals">
+              ${s.signals.map(sig => `<span class="tag">${sig}</span>`).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("data.json introuvable");
+        const data = await res.json();
+        allStocks = data.stocks || [];
+        document.getElementById("updatedAt").textContent =
+          `Dernière mise à jour : ${data.updated_at} • ${data.count} actions analysées`;
+        render();
+      } catch (e) {
+        document.getElementById("updatedAt").textContent = "En attente de la première génération de data.json";
+        document.getElementById("grid").innerHTML =
+          `<div class="empty">Lancez d'abord le workflow GitHub Actions dans l'onglet <b>Actions</b> pour générer <code>data.json</code>.</div>`;
+      }
+    }
+
+    document.getElementById("search").addEventListener("input", render);
+    document.getElementById("sort").addEventListener("change", render);
+    loadData();
+  </script>
+</body>
+</html>
