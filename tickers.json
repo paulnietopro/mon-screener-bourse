@@ -1,0 +1,32 @@
+{
+  "Ma Watchlist": [
+    "MC.PA",
+    "TTE.PA",
+    "AAPL",
+    "NVDA"
+  ],
+  "CAC 40 (extrait)": [
+    "AI.PA",
+    "AIR.PA",
+    "BNP.PA",
+    "CAP.PA",
+    "DG.PA",
+    "EL.PA",
+    "KER.PA",
+    "MC.PA",
+    "OR.PA",
+    "RMS.PA",
+    "SAF.PA",
+    "SAN.PA",
+    "SU.PA",
+    "TTE.PA"
+  ],
+  "Tech US": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "GOOGL",
+    "AMZN",
+    "META"
+  ]
+}
