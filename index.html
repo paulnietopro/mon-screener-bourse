@@ -89,6 +89,9 @@
 
     <div class="controls">
       <input type="search" id="search" placeholder="Rechercher une action, un symbole ou un secteur..." />
+      <select id="listFilter">
+        <option value="ALL">Toutes les listes</option>
+      </select>
       <select id="sort">
         <option value="score">Trier par : Score décroissant</option>
         <option value="rsi">Trier par : RSI croissant (survente)</option>
@@ -115,13 +118,18 @@
 
     function render() {
       const q = document.getElementById("search").value.toLowerCase();
+      const selectedList = document.getElementById("listFilter").value;
       const sortBy = document.getElementById("sort").value;
 
-      let list = allStocks.filter(s =>
-        s.name.toLowerCase().includes(q) ||
-        s.symbol.toLowerCase().includes(q) ||
-        s.sector.toLowerCase().includes(q)
-      );
+      let list = allStocks.filter(s => {
+        const matchSearch =
+          s.name.toLowerCase().includes(q) ||
+          s.symbol.toLowerCase().includes(q) ||
+          s.sector.toLowerCase().includes(q);
+        const matchList =
+          selectedList === "ALL" || (s.lists && s.lists.includes(selectedList));
+        return matchSearch && matchList;
+      });
 
       list.sort((a, b) => {
         if (sortBy === "score") return b.score - a.score;
@@ -176,6 +184,11 @@
         if (!res.ok) throw new Error("data.json introuvable");
         const data = await res.json();
         allStocks = data.stocks || [];
+
+        const listSelect = document.getElementById("listFilter");
+        listSelect.innerHTML = `<option value="ALL">Toutes les listes</option>` +
+          (data.lists || []).map(l => `<option value="${l}">${l}</option>`).join("");
+
         document.getElementById("updatedAt").textContent =
           `Dernière mise à jour : ${data.updated_at} • ${data.count} actions analysées`;
         render();
@@ -187,6 +200,7 @@
     }
 
     document.getElementById("search").addEventListener("input", render);
+    document.getElementById("listFilter").addEventListener("change", render);
     document.getElementById("sort").addEventListener("change", render);
     loadData();
   </script>
