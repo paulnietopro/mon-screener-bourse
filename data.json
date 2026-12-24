@@ -1,0 +1,159 @@
+{
+  "updated_at": "2026-12-24 22:45 UTC",
+  "count": 8,
+  "stocks": [
+    {
+      "symbol": "TTE.PA",
+      "name": "TOTALENERGIES",
+      "sector": "Energy",
+      "currency": "EUR",
+      "price": 78.89,
+      "change_pct": -0.18,
+      "ma50": 79.92,
+      "ma200": 75.93,
+      "rsi": 51.8,
+      "dist_high_52w": -7.66,
+      "pe": 9.16,
+      "roe_pct": 17.8,
+      "dividend_pct": 4.56,
+      "score": 80,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "currency": "USD",
+      "price": 345.67,
+      "change_pct": 0.95,
+      "ma50": 345.58,
+      "ma200": 311.94,
+      "rsi": 53.1,
+      "dist_high_52w": -3.59,
+      "pe": 38.49,
+      "roe_pct": 142.3,
+      "dividend_pct": 33.0,
+      "score": 75,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "currency": "USD",
+      "price": 466.63,
+      "change_pct": 1.4,
+      "ma50": 495.15,
+      "ma200": 449.08,
+      "rsi": 49.8,
+      "dist_high_52w": -15.88,
+      "pe": 24.35,
+      "roe_pct": 34.2,
+      "dividend_pct": 89.0,
+      "score": 72,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "AI.PA",
+      "name": "AIR LIQUIDE",
+      "sector": "Basic Materials",
+      "currency": "EUR",
+      "price": 186.0,
+      "change_pct": 0.61,
+      "ma50": 185.59,
+      "ma200": 171.55,
+      "rsi": 49.1,
+      "dist_high_52w": -4.62,
+      "pe": 33.51,
+      "roe_pct": 14.0,
+      "dividend_pct": 1.82,
+      "score": 69,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "SAN.PA",
+      "name": "SANOFI",
+      "sector": "Healthcare",
+      "currency": "EUR",
+      "price": 100.8,
+      "change_pct": 0.14,
+      "ma50": 88.99,
+      "ma200": 78.66,
+      "rsi": 69.6,
+      "dist_high_52w": 0.0,
+      "pe": 29.3,
+      "roe_pct": 5.7,
+      "dividend_pct": 4.09,
+      "score": 59,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "SU.PA",
+      "name": "SCHNEIDER ELECTRIC SE",
+      "sector": "Industrials",
+      "currency": "EUR",
+      "price": 235.85,
+      "change_pct": 0.0,
+      "ma50": 234.09,
+      "ma200": 263.97,
+      "rsi": 54.8,
+      "dist_high_52w": -24.16,
+      "pe": 28.35,
+      "roe_pct": 18.6,
+      "dividend_pct": 1.78,
+      "score": 51,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "MC.PA",
+      "name": "LVMH",
+      "sector": "Consumer Cyclical",
+      "currency": "EUR",
+      "price": 373.2,
+      "change_pct": 0.24,
+      "ma50": 386.95,
+      "ma200": 435.19,
+      "rsi": 43.4,
+      "dist_high_52w": -41.02,
+      "pe": 17.01,
+      "roe_pct": 16.6,
+      "dividend_pct": 3.49,
+      "score": 47,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "currency": "USD",
+      "price": 141.83,
+      "change_pct": 0.72,
+      "ma50": 167.02,
+      "ma200": 197.56,
+      "rsi": 47.4,
+      "dist_high_52w": -40.62,
+      "pe": 15.23,
+      "roe_pct": 117.4,
+      "dividend_pct": 73.0,
+      "score": 47,
+      "signals": [
+        "Sous la MM200"
+      ]
+    }
+  ]
+}
