@@ -1,12 +1,193 @@
 {
-  "updated_at": "2026-12-24 23:06 UTC",
-  "count": 6,
+  "updated_at": "2026-12-26 02:21 UTC",
+  "count": 46,
   "lists": [
     "Ma Watchlist",
     "CAC 40",
     "Tech US"
   ],
   "stocks": [
+    {
+      "symbol": "PUB.PA",
+      "name": "PUBLICIS GROUPE SA",
+      "sector": "Communication Services",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 105.75,
+      "change_pct": 0.86,
+      "ma50": 102.79,
+      "ma200": 90.63,
+      "rsi": 57.3,
+      "dist_high_52w": -2.89,
+      "pe": 16.47,
+      "roe_pct": 16.2,
+      "dividend_pct": 3.55,
+      "score": 87,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "ENX.PA",
+      "name": "EURONEXT",
+      "sector": "Financial Services",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 179.7,
+      "change_pct": -0.17,
+      "ma50": 172.53,
+      "ma200": 154.98,
+      "rsi": 59.4,
+      "dist_high_52w": -0.17,
+      "pe": 24.42,
+      "roe_pct": 17.2,
+      "dividend_pct": 1.77,
+      "score": 82,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "CS.PA",
+      "name": "AXA",
+      "sector": "Financial Services",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 48.73,
+      "change_pct": 0.47,
+      "ma50": 45.36,
+      "ma200": 42.65,
+      "rsi": 69.5,
+      "dist_high_52w": 0.0,
+      "pe": 13.13,
+      "roe_pct": 14.9,
+      "dividend_pct": 4.76,
+      "score": 81,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "BNP.PA",
+      "name": "BNP PARIBAS ACT.A",
+      "sector": "Financial Services",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 95.51,
+      "change_pct": 0.22,
+      "ma50": 91.15,
+      "ma200": 93.09,
+      "rsi": 60.3,
+      "dist_high_52w": -12.5,
+      "pe": 8.36,
+      "roe_pct": 10.9,
+      "dividend_pct": 6.76,
+      "score": 81,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "GLE.PA",
+      "name": "SOCIETE GENERALE",
+      "sector": "Financial Services",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 69.98,
+      "change_pct": 0.27,
+      "ma50": 64.93,
+      "ma200": 69.67,
+      "rsi": 61.9,
+      "dist_high_52w": -15.97,
+      "pe": 8.59,
+      "roe_pct": 9.6,
+      "dividend_pct": 2.5,
+      "score": 81,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "TTE.PA",
+      "name": "TOTALENERGIES",
+      "sector": "Energy",
+      "lists": [
+        "Ma Watchlist",
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 78.89,
+      "change_pct": -0.18,
+      "ma50": 79.92,
+      "ma200": 75.93,
+      "rsi": 51.8,
+      "dist_high_52w": -7.66,
+      "pe": 9.05,
+      "roe_pct": 17.8,
+      "dividend_pct": 4.56,
+      "score": 80,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "BN.PA",
+      "name": "DANONE",
+      "sector": "Consumer Defensive",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 66.84,
+      "change_pct": 0.42,
+      "ma50": 66.65,
+      "ma200": 65.74,
+      "rsi": 48.7,
+      "dist_high_52w": -10.83,
+      "pe": 22.21,
+      "roe_pct": 12.2,
+      "dividend_pct": 3.37,
+      "score": 80,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "VIE.PA",
+      "name": "VEOLIA ENVIRON.",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 36.06,
+      "change_pct": 0.25,
+      "ma50": 34.44,
+      "ma200": 33.98,
+      "rsi": 58.7,
+      "dist_high_52w": -3.89,
+      "pe": 20.97,
+      "roe_pct": 13.4,
+      "dividend_pct": 4.16,
+      "score": 80,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
@@ -24,7 +205,7 @@
       "dist_high_52w": -3.59,
       "pe": 38.49,
       "roe_pct": 142.3,
-      "dividend_pct": 33.0,
+      "dividend_pct": 31.0,
       "score": 75,
       "signals": [
         "Tendance long terme haussière"
@@ -44,10 +225,32 @@
       "ma200": 250.89,
       "rsi": 63.7,
       "dist_high_52w": -3.45,
-      "pe": 22.2,
+      "pe": 22.17,
       "roe_pct": 27.4,
       "dividend_pct": 0.0,
       "score": 75,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "BVI.PA",
+      "name": "BUREAU VERITAS",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 32.79,
+      "change_pct": 0.43,
+      "ma50": 30.78,
+      "ma200": 27.65,
+      "rsi": 66.3,
+      "dist_high_52w": -0.36,
+      "pe": 29.28,
+      "roe_pct": 32.9,
+      "dividend_pct": 2.81,
+      "score": 74,
       "signals": [
         "Tendance long terme haussière"
       ]
@@ -68,10 +271,101 @@
       "dist_high_52w": -5.16,
       "pe": 25.14,
       "roe_pct": 32.3,
-      "dividend_pct": 30.0,
+      "dividend_pct": 29.0,
       "score": 74,
       "signals": [
         "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "CAP.PA",
+      "name": "CAPGEMINI",
+      "sector": "Technology",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 129.75,
+      "change_pct": 0.62,
+      "ma50": 124.15,
+      "ma200": 106.69,
+      "rsi": 60.2,
+      "dist_high_52w": -11.22,
+      "pe": 16.51,
+      "roe_pct": 12.2,
+      "dividend_pct": 2.62,
+      "score": 73,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "ENGI.PA",
+      "name": "ENGIE",
+      "sector": "Utilities",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 26.61,
+      "change_pct": 0.26,
+      "ma50": 24.82,
+      "ma200": 25.72,
+      "rsi": 67.8,
+      "dist_high_52w": -5.34,
+      "pe": 16.33,
+      "roe_pct": 12.2,
+      "dividend_pct": 5.07,
+      "score": 73,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "ORA.PA",
+      "name": "ORANGE",
+      "sector": "Communication Services",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 17.25,
+      "change_pct": 0.0,
+      "ma50": 15.15,
+      "ma200": 15.84,
+      "rsi": 82.6,
+      "dist_high_52w": -3.69,
+      "pe": 4.25,
+      "roe_pct": 14.2,
+      "dividend_pct": 4.35,
+      "score": 73,
+      "signals": [
+        "Tendance long terme haussière",
+        "Zone de surachat (prudence)",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "RNO.PA",
+      "name": "RENAULT",
+      "sector": "Consumer Cyclical",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 29.2,
+      "change_pct": 2.06,
+      "ma50": 27.56,
+      "ma200": 27.55,
+      "rsi": 62.8,
+      "dist_high_52w": -13.58,
+      "pe": 8.93,
+      "roe_pct": 5.0,
+      "dividend_pct": 7.53,
+      "score": 73,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
       ]
     },
     {
@@ -90,10 +384,236 @@
       "dist_high_52w": -15.88,
       "pe": 24.35,
       "roe_pct": 34.2,
-      "dividend_pct": 89.0,
+      "dividend_pct": 84.0,
       "score": 72,
       "signals": [
         "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "OR.PA",
+      "name": "L'OREAL",
+      "sector": "Consumer Defensive",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 456.0,
+      "change_pct": 0.5,
+      "ma50": 443.44,
+      "ma200": 390.87,
+      "rsi": 56.1,
+      "dist_high_52w": -1.9,
+      "pe": 38.71,
+      "roe_pct": 19.4,
+      "dividend_pct": 1.58,
+      "score": 70,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "DG.PA",
+      "name": "VINCI",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 116.6,
+      "change_pct": 0.39,
+      "ma50": 113.46,
+      "ma200": 118.59,
+      "rsi": 52.7,
+      "dist_high_52w": -14.78,
+      "pe": 12.94,
+      "roe_pct": 16.3,
+      "dividend_pct": 4.33,
+      "score": 70,
+      "signals": [
+        "Sous la MM200",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "AI.PA",
+      "name": "AIR LIQUIDE",
+      "sector": "Basic Materials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 186.0,
+      "change_pct": 0.61,
+      "ma50": 185.59,
+      "ma200": 171.55,
+      "rsi": 49.1,
+      "dist_high_52w": -4.62,
+      "pe": 33.51,
+      "roe_pct": 14.0,
+      "dividend_pct": 1.81,
+      "score": 69,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "AIR.PA",
+      "name": "AIRBUS SE",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 210.2,
+      "change_pct": -0.07,
+      "ma50": 198.86,
+      "ma200": 190.09,
+      "rsi": 63.0,
+      "dist_high_52w": -2.78,
+      "pe": 26.95,
+      "roe_pct": 23.5,
+      "dividend_pct": 1.52,
+      "score": 69,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "ML.PA",
+      "name": "MICHELIN",
+      "sector": "Non classé",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 33.14,
+      "change_pct": 0.61,
+      "ma50": 32.3,
+      "ma200": 32.4,
+      "rsi": 60.8,
+      "dist_high_52w": -5.77,
+      "pe": 3.24,
+      "roe_pct": null,
+      "dividend_pct": null,
+      "score": 68,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "RI.PA",
+      "name": "PERNOD RICARD",
+      "sector": "Consumer Defensive",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 68.08,
+      "change_pct": 0.03,
+      "ma50": 68.49,
+      "ma200": 62.58,
+      "rsi": 43.5,
+      "dist_high_52w": -15.92,
+      "pe": 14.27,
+      "roe_pct": 7.6,
+      "dividend_pct": 6.9,
+      "score": 65,
+      "signals": [
+        "Tendance long terme haussière",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "ACA.PA",
+      "name": "CREDIT AGRICOLE",
+      "sector": "Financial Services",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 15.72,
+      "change_pct": 0.45,
+      "ma50": 15.47,
+      "ma200": 16.36,
+      "rsi": 55.2,
+      "dist_high_52w": -19.34,
+      "pe": 7.59,
+      "roe_pct": 9.3,
+      "dividend_pct": 10.81,
+      "score": 63,
+      "signals": [
+        "Sous la MM200",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "FGR.PA",
+      "name": "EIFFAGE",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 113.2,
+      "change_pct": 0.22,
+      "ma50": 107.0,
+      "ma200": 117.73,
+      "rsi": 60.2,
+      "dist_high_52w": -19.67,
+      "pe": 10.31,
+      "roe_pct": 17.7,
+      "dividend_pct": 4.24,
+      "score": 63,
+      "signals": [
+        "Sous la MM200",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "SAF.PA",
+      "name": "SAFRAN",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 331.2,
+      "change_pct": 0.7,
+      "ma50": 304.2,
+      "ma200": 313.31,
+      "rsi": 64.5,
+      "dist_high_52w": -8.91,
+      "pe": 35.57,
+      "roe_pct": 27.5,
+      "dividend_pct": 1.01,
+      "score": 63,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "SGO.PA",
+      "name": "SAINT GOBAIN",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 73.66,
+      "change_pct": 0.68,
+      "ma50": 72.16,
+      "ma200": 74.03,
+      "rsi": 53.0,
+      "dist_high_52w": -16.45,
+      "pe": 13.67,
+      "roe_pct": 11.0,
+      "dividend_pct": 3.12,
+      "score": 63,
+      "signals": [
+        "Sous la MM200",
+        "Valorisation attractive"
       ]
     },
     {
@@ -110,10 +630,258 @@
       "ma200": 333.46,
       "rsi": 56.0,
       "dist_high_52w": -27.1,
-      "pe": 15.15,
+      "pe": 15.3,
       "roe_pct": 44.3,
-      "dividend_pct": 31.0,
+      "dividend_pct": 30.0,
       "score": 62,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "AC.PA",
+      "name": "ACCOR",
+      "sector": "Consumer Cyclical",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 50.48,
+      "change_pct": 1.35,
+      "ma50": 49.08,
+      "ma200": 46.14,
+      "rsi": 55.3,
+      "dist_high_52w": -4.32,
+      "pe": 44.28,
+      "roe_pct": 8.0,
+      "dividend_pct": 2.67,
+      "score": 60,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "MT.AS",
+      "name": "ARCELORMITTAL SA",
+      "sector": "Basic Materials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 57.36,
+      "change_pct": 0.6,
+      "ma50": 55.1,
+      "ma200": 56.2,
+      "rsi": 58.0,
+      "dist_high_52w": -14.88,
+      "pe": 48.61,
+      "roe_pct": 1.8,
+      "dividend_pct": 91.0,
+      "score": 60,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "DSY.PA",
+      "name": "DASSAULT SYSTEMES",
+      "sector": "Technology",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 23.47,
+      "change_pct": 0.04,
+      "ma50": 23.83,
+      "ma200": 20.65,
+      "rsi": 52.3,
+      "dist_high_52w": -10.39,
+      "pe": 23.71,
+      "roe_pct": 14.9,
+      "dividend_pct": 1.15,
+      "score": 60,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "ERF.PA",
+      "name": "EUROFINS SCIENT.",
+      "sector": "Healthcare",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 94.14,
+      "change_pct": 0.0,
+      "ma50": 87.82,
+      "ma200": 72.67,
+      "rsi": 71.0,
+      "dist_high_52w": 0.0,
+      "pe": 32.69,
+      "roe_pct": 11.3,
+      "dividend_pct": 76.0,
+      "score": 59,
+      "signals": [
+        "Tendance long terme haussière",
+        "Zone de surachat (prudence)"
+      ]
+    },
+    {
+      "symbol": "SAN.PA",
+      "name": "SANOFI",
+      "sector": "Healthcare",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 100.8,
+      "change_pct": 0.14,
+      "ma50": 88.99,
+      "ma200": 78.66,
+      "rsi": 69.6,
+      "dist_high_52w": 0.0,
+      "pe": 29.3,
+      "roe_pct": 5.7,
+      "dividend_pct": 4.09,
+      "score": 59,
+      "signals": [
+        "Tendance long terme haussière"
+      ]
+    },
+    {
+      "symbol": "EN.PA",
+      "name": "BOUYGUES",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 48.55,
+      "change_pct": 0.58,
+      "ma50": 43.58,
+      "ma200": 46.47,
+      "rsi": 76.5,
+      "dist_high_52w": -8.4,
+      "pe": 24.27,
+      "roe_pct": 6.0,
+      "dividend_pct": 4.33,
+      "score": 57,
+      "signals": [
+        "Tendance long terme haussière",
+        "Zone de surachat (prudence)"
+      ]
+    },
+    {
+      "symbol": "URW.PA",
+      "name": "UNIBAIL-RODAMCO-WESTFIELD",
+      "sector": "Real Estate",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 96.16,
+      "change_pct": 0.1,
+      "ma50": 92.92,
+      "ma200": 96.64,
+      "rsi": 61.2,
+      "dist_high_52w": -9.2,
+      "pe": 8.9,
+      "roe_pct": 8.6,
+      "dividend_pct": 4.68,
+      "score": 56,
+      "signals": [
+        "Sous la MM200",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "HO.PA",
+      "name": "THALES",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 283.1,
+      "change_pct": -0.04,
+      "ma50": 242.8,
+      "ma200": 238.1,
+      "rsi": 76.3,
+      "dist_high_52w": -0.04,
+      "pe": 38.99,
+      "roe_pct": 19.4,
+      "dividend_pct": 1.41,
+      "score": 55,
+      "signals": [
+        "Tendance long terme haussière",
+        "Zone de surachat (prudence)"
+      ]
+    },
+    {
+      "symbol": "SU.PA",
+      "name": "SCHNEIDER ELECTRIC SE",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 235.85,
+      "change_pct": 0.0,
+      "ma50": 234.09,
+      "ma200": 263.97,
+      "rsi": 54.8,
+      "dist_high_52w": -24.16,
+      "pe": 28.35,
+      "roe_pct": 18.6,
+      "dividend_pct": 1.78,
+      "score": 51,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "CA.PA",
+      "name": "CARREFOUR",
+      "sector": "Consumer Defensive",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 13.38,
+      "change_pct": 0.98,
+      "ma50": 13.76,
+      "ma200": 15.31,
+      "rsi": 44.3,
+      "dist_high_52w": -20.4,
+      "pe": 6.22,
+      "roe_pct": 8.4,
+      "dividend_pct": 7.25,
+      "score": 48,
+      "signals": [
+        "Sous la MM200",
+        "Valorisation attractive"
+      ]
+    },
+    {
+      "symbol": "MC.PA",
+      "name": "LVMH",
+      "sector": "Consumer Cyclical",
+      "lists": [
+        "Ma Watchlist",
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 373.2,
+      "change_pct": 0.24,
+      "ma50": 386.95,
+      "ma200": 435.19,
+      "rsi": 43.4,
+      "dist_high_52w": -41.02,
+      "pe": 16.98,
+      "roe_pct": 16.6,
+      "dividend_pct": 3.48,
+      "score": 47,
       "signals": [
         "Sous la MM200"
       ]
@@ -135,8 +903,141 @@
       "dist_high_52w": -40.62,
       "pe": 15.23,
       "roe_pct": 117.4,
-      "dividend_pct": 73.0,
+      "dividend_pct": 71.0,
       "score": 47,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "LR.PA",
+      "name": "LEGRAND",
+      "sector": "Industrials",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 138.05,
+      "change_pct": 0.62,
+      "ma50": 131.47,
+      "ma200": 138.69,
+      "rsi": 60.3,
+      "dist_high_52w": -12.37,
+      "pe": 25.8,
+      "roe_pct": 19.0,
+      "dividend_pct": 1.72,
+      "score": 44,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "RMS.PA",
+      "name": "HERMES INTL",
+      "sector": "Consumer Cyclical",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 1207.0,
+      "change_pct": 1.13,
+      "ma50": 1276.92,
+      "ma200": 1501.12,
+      "rsi": 41.7,
+      "dist_high_52w": -45.57,
+      "pe": 28.07,
+      "roe_pct": 25.5,
+      "dividend_pct": 1.49,
+      "score": 36,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "STMPA.PA",
+      "name": "STMICROELECTRONICS",
+      "sector": "Technology",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 42.47,
+      "change_pct": 1.31,
+      "ma50": 40.05,
+      "ma200": 46.2,
+      "rsi": 57.4,
+      "dist_high_52w": -38.52,
+      "pe": 86.68,
+      "roe_pct": 3.0,
+      "dividend_pct": 79.0,
+      "score": 35,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "EL.PA",
+      "name": "ESSILORLUXOTTICA",
+      "sector": "Healthcare",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 158.75,
+      "change_pct": 0.03,
+      "ma50": 173.32,
+      "ma200": 170.35,
+      "rsi": 35.1,
+      "dist_high_52w": -42.38,
+      "pe": 30.07,
+      "roe_pct": 6.7,
+      "dividend_pct": 2.52,
+      "score": 26,
+      "signals": [
+        "Sous la MM200"
+      ]
+    },
+    {
+      "symbol": "KER.PA",
+      "name": "KERING",
+      "sector": "Consumer Cyclical",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 151.14,
+      "change_pct": 0.76,
+      "ma50": 178.31,
+      "ma200": 230.34,
+      "rsi": 27.2,
+      "dist_high_52w": -51.66,
+      "pe": null,
+      "roe_pct": -1.6,
+      "dividend_pct": 1.98,
+      "score": 20,
+      "signals": [
+        "Sous la MM200",
+        "Zone de survente (opportunité)"
+      ]
+    },
+    {
+      "symbol": "STLAP.PA",
+      "name": "STELLANTIS NV",
+      "sector": "Consumer Cyclical",
+      "lists": [
+        "CAC 40"
+      ],
+      "currency": "EUR",
+      "price": 2.98,
+      "change_pct": 1.71,
+      "ma50": 3.44,
+      "ma200": 4.92,
+      "rsi": 44.9,
+      "dist_high_52w": -69.31,
+      "pe": null,
+      "roe_pct": -26.5,
+      "dividend_pct": 0.0,
+      "score": 15,
       "signals": [
         "Sous la MM200"
       ]
